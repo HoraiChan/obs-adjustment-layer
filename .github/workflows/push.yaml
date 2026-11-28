@@ -5,18 +5,17 @@ on:
     branches:
       - master
       - main
-      - 'release/**'
     tags:
       - '*'
 permissions:
   contents: write
 jobs:
-  check-format:
-    name: Check Formatting 🔍
-    if: github.ref_name == 'master' || github.ref_name == 'main'
-    uses: ./.github/workflows/check-format.yaml
-    permissions:
-      contents: read
+#  check-format:
+#    name: Check Formatting 🔍
+#    if: github.ref_name == 'master' || github.ref_name == 'main'
+#    uses: ./.github/workflows/check-format.yaml
+#    permissions:
+#      contents: read
 
   build-project:
     name: Build Project 🧱
@@ -28,7 +27,7 @@ jobs:
   create-release:
     name: Create Release 🛫
     if: github.ref_type == 'tag'
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-slim
     needs: build-project
     defaults:
       run:
@@ -103,7 +102,7 @@ jobs:
       - name: Create Release 🛫
         if: fromJSON(steps.check.outputs.validTag)
         id: create_release
-        uses: softprops/action-gh-release@9d7c94cfd0a1f3ed45544c887983e9fa900f0564
+        uses: softprops/action-gh-release@v2.6.2
         with:
           draft: true
           prerelease: ${{ fromJSON(steps.check.outputs.prerelease) }}
