@@ -33,13 +33,13 @@
     },
     "platformConfig": {
         "macos": {
-            "bundleId": "com.example.plugintemplate-for-obs"
+            "bundleId": "jp.horaiken.adjustment-layer"
         }
     },
-    "name": "plugintemplate-for-obs",
-    "displayName": "Plugin Template for OBS",
-    "version": "1.0.0",
-    "author": "Your Name Here",
-    "website": "https://example.com",
-    "email": "me@example.com"
+    "name": "adjustment-layer",
+    "displayName": "Adjustment Layer for OBS",
+    "version": "1.1.2",
+    "author": "horaichan",
+    "website": "https://github.com/horaichan/obs-adjustment-layer",
+    "email": ""
 }
