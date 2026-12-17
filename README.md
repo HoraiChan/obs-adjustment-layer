@@ -12,6 +12,16 @@ OBS Studioに「このソースより後ろにある全てのソースに、ま�
 
 ---
 
+## Linux (Community Build) / Linux版（コミュニティビルド）
+
+Thanks to [@xurei](https://github.com/xurei), a Linux build is available from their fork! I can't test on Linux myself, so this is a huge help — thank you!
+
+<small>xureiさんがLinux版を作ってくれました！Linux環境がなくテストできないので、本当に助かります。ありがとうございます！</small>
+
+👉 [Download the Linux build (v1.1.2-linux)](https://github.com/xurei/obs-adjustment-layer/releases/tag/v1.1.2-linux)
+
+---
+
 ## How to Use / 使い方
 
 1. Add **"Adjustment Layer"** from the Sources panel.  
@@ -36,6 +46,7 @@ Supports OBS Studio 31, 32, and 33. OBS 33 requires version 1.1.2 or later. On W
 ## How to Build / ビルド方法
 
 This plugin supports both **Out-of-tree builds (Recommended)** and **In-tree builds (Optional)**.
+
 <small>
 本プラグインは **Out-of-tree ビルド（推奨）** と **In-tree ビルド（任意）** の両方に対応しています。
 </small>
@@ -54,6 +65,7 @@ OBS Studio のビルド成果物を参照して、プラグイン単体をビル
 
 `obs-studio` is expected to be located in the parent directory of this repository
 You can specify a custom location via the `OBS_ROOT` environment variable
+
 <small>
 OBS Studio のソースコードが本リポジトリの親ディレクトリにあることを想定しています。  
 別の場所にある場合は `OBS_ROOT` 環境変数で指定できます。
